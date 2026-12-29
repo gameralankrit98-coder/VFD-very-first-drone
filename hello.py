@@ -1,2 +1,5 @@
-print ("hello world ")
+import time
+
+a= int(input("enter username ; "))
+
 
